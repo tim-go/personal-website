@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 720" role="img" aria-labelledby="title desc">
+  <title id="title">Agentic Iterative Development With Living Specs</title>
+  <desc id="desc">A timeline diagram showing overlapping disciplines across agentic coding cycles, with Living Specs as the durable context layer and spec reconciliation happening alongside agent build.</desc>
+  <defs>
+    <style>
+      .title { font: 700 30px Arial, sans-serif; fill: #111827; }
+      .subtitle { font: 18px Arial, sans-serif; fill: #374151; }
+      .label { font: 16px Arial, sans-serif; fill: #111827; }
+      .small { font: 13px Arial, sans-serif; fill: #374151; }
+      .phase { font: 15px Arial, sans-serif; fill: #111827; }
+      .cycle { font: 700 18px Arial, sans-serif; fill: #111827; }
+      .grid { stroke: #d1d5db; stroke-width: 1; }
+      .axis { stroke: #111827; stroke-width: 3; }
+      .box { fill: #f9fafb; stroke: #111827; stroke-width: 2; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#111827"/>
+    </marker>
+  </defs>
+
+  <rect width="1080" height="720" fill="#ffffff"/>
+
+  <text x="540" y="42" text-anchor="middle" class="title">Agentic Iterative Development</text>
+  <text x="540" y="72" text-anchor="middle" class="subtitle">Living Specs keep product truth current while agents build, humans evaluate, and the system learns.</text>
+
+  <rect x="190" y="120" width="820" height="440" class="box"/>
+
+  <line x1="330" y1="120" x2="330" y2="560" class="grid"/>
+  <line x1="470" y1="120" x2="470" y2="560" class="grid"/>
+  <line x1="610" y1="120" x2="610" y2="560" class="grid"/>
+  <line x1="750" y1="120" x2="750" y2="560" class="grid"/>
+  <line x1="890" y1="120" x2="890" y2="560" class="grid"/>
+
+  <line x1="190" y1="175" x2="1010" y2="175" class="grid"/>
+  <line x1="190" y1="230" x2="1010" y2="230" class="grid"/>
+  <line x1="190" y1="285" x2="1010" y2="285" class="grid"/>
+  <line x1="190" y1="340" x2="1010" y2="340" class="grid"/>
+  <line x1="190" y1="395" x2="1010" y2="395" class="grid"/>
+  <line x1="190" y1="450" x2="1010" y2="450" class="grid"/>
+  <line x1="190" y1="505" x2="1010" y2="505" class="grid"/>
+
+  <text x="260" y="105" text-anchor="middle" class="phase">Frame</text>
+  <text x="400" y="105" text-anchor="middle" class="phase">Build</text>
+  <text x="540" y="105" text-anchor="middle" class="phase">Use</text>
+  <text x="680" y="105" text-anchor="middle" class="phase">Evaluate</text>
+  <text x="820" y="105" text-anchor="middle" class="phase">Adjust</text>
+  <text x="950" y="105" text-anchor="middle" class="phase">Rebuild</text>
+
+  <text x="260" y="150" text-anchor="middle" class="cycle">C1</text>
+  <text x="400" y="150" text-anchor="middle" class="cycle">C2</text>
+  <text x="540" y="150" text-anchor="middle" class="cycle">C3</text>
+  <text x="680" y="150" text-anchor="middle" class="cycle">C4</text>
+  <text x="820" y="150" text-anchor="middle" class="cycle">C5</text>
+  <text x="950" y="150" text-anchor="middle" class="cycle">C6</text>
+
+  <text x="170" y="208" text-anchor="end" class="label">Living Specs</text>
+  <text x="170" y="263" text-anchor="end" class="label">Prompting</text>
+  <text x="170" y="318" text-anchor="end" class="label">Agent Build</text>
+  <text x="170" y="373" text-anchor="end" class="label">Spec Reconcile</text>
+  <text x="170" y="428" text-anchor="end" class="label">Human Review</text>
+  <text x="170" y="483" text-anchor="end" class="label">Tests &amp; Evidence</text>
+  <text x="170" y="538" text-anchor="end" class="label">Use &amp; Feedback</text>
+
+  <path d="M205,218 C245,184 300,184 330,202 C380,228 470,220 545,216 C660,210 785,210 995,215 L995,230 L205,230 Z" fill="#ef4444" stroke="#991b1b" stroke-width="2"/>
+  <path d="M205,270 C285,245 405,244 520,255 C625,269 740,267 995,271 L995,285 L205,285 Z" fill="#f97316" stroke="#9a3412" stroke-width="2"/>
+  <path d="M205,338 L300,338 L330,305 L365,334 L405,292 L450,326 L500,296 L560,318 L625,300 L690,320 L760,308 L830,326 L910,318 L995,334 L995,340 L205,340 Z" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+  <path d="M205,392 L330,392 C450,380 560,366 675,374 C790,382 900,390 995,391 L995,395 L205,395 Z" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/>
+  <path d="M205,448 L265,448 C330,418 430,397 560,402 C700,407 850,424 995,436 L995,450 L205,450 Z" fill="#84cc16" stroke="#3f6212" stroke-width="2"/>
+  <path d="M205,503 L300,503 C405,486 500,470 555,480 C620,492 675,465 740,477 C810,490 880,478 995,492 L995,505 L205,505 Z" fill="#a3e635" stroke="#4d7c0f" stroke-width="2"/>
+  <path d="M205,558 L330,558 C470,550 600,543 710,532 C820,522 900,522 995,536 L995,560 L205,560 Z" fill="#22d3ee" stroke="#0e7490" stroke-width="2"/>
+
+  <text x="214" y="615" class="small">Context first: agents read the spec before inferring from code.</text>
+  <text x="214" y="640" class="small">Each cycle can update both implementation and product truth.</text>
+  <text x="214" y="665" class="small">Release facts stay anchored while the living spec continues to evolve.</text>
+
+  <line x1="670" y1="650" x2="985" y2="650" class="axis" marker-end="url(#arrow)"/>
+  <text x="990" y="680" text-anchor="end" class="label">Time</text>
+</svg>

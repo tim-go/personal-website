@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.firebase/
+.firebaserc
+firebase-debug.log
+*.local
+
+# Local source material with personal/private details.
+docs/*.doc
+docs/*.docx
+docs/*.jpg

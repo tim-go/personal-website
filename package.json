@@ -1,0 +1,10 @@
+{
+  "name": "timgo-personal-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.js",
+    "dev": "npm run build && python3 -m http.server 5173 --directory dist"
+  }
+}
